@@ -3862,7 +3862,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/tank/proprietary/vendor/lib/rfsa/adsp/bm2n52.bin:$(TARGET_COPY_OUT_VENDOR)/lib/rfsa/adsp/bm2n52.bin \
     vendor/motorola/tank/proprietary/vendor/lib/rfsa/adsp/bm2n53.bin:$(TARGET_COPY_OUT_VENDOR)/lib/rfsa/adsp/bm2n53.bin \
     vendor/motorola/tank/proprietary/vendor/lib/rfsa/adsp/libhalide_hexagon_remote_skel.so:$(TARGET_COPY_OUT_VENDOR)/lib/rfsa/adsp/libhalide_hexagon_remote_skel.so \
-    vendor/motorola/tank/proprietary/vendor/lib64/android.hidl.base@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.base@1.0.so \
     vendor/motorola/tank/proprietary/vendor/lib64/libQnnChrometraceProfilingReader.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libQnnChrometraceProfilingReader.so \
     vendor/motorola/tank/proprietary/vendor/lib64/libQnnCpu.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libQnnCpu.so \
     vendor/motorola/tank/proprietary/vendor/lib64/libQnnDsp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libQnnDsp.so \
