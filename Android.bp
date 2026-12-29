@@ -4,6 +4,7 @@
 
 soong_namespace {
     imports: [
+        "device/motorola/sm7450-common",
         "vendor/motorola/sm7450-common",
         "hardware/motorola",
         "hardware/qcom-caf/sm8450",
@@ -2028,6 +2029,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libgui_shim_vendor",
+                "libgui_shim_tank",
                 "libutils",
                 "libcutils",
                 "liblog",
@@ -2054,6 +2056,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libgui_shim_vendor",
+                "libgui_shim_tank",
                 "libutils",
                 "libcutils",
                 "liblog",
