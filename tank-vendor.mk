@@ -3790,7 +3790,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     vendor/motorola/tank/proprietary/system_ext/lib/libenginepostproc.moto.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/lib/libenginepostproc.moto.so \
     vendor/motorola/tank/proprietary/system_ext/lib/libmotopostprocclient.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/lib/libmotopostprocclient.so \
-    vendor/motorola/tank/proprietary/system_ext/lib/vendor.qti.hardware.camera.postproc@1.0.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/lib/vendor.qti.hardware.camera.postproc@1.0.so \
     vendor/motorola/tank/proprietary/system_ext/lib64/android.hardware.camera.common-V1-ndk.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/lib64/android.hardware.camera.common-V1-ndk.so \
     vendor/motorola/tank/proprietary/system_ext/lib64/android.hardware.camera.common@1.0.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/lib64/android.hardware.camera.common@1.0.so \
     vendor/motorola/tank/proprietary/system_ext/lib64/android.hardware.camera.device-V1-ndk.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/lib64/android.hardware.camera.device-V1-ndk.so \
@@ -3812,7 +3811,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/tank/proprietary/system_ext/lib64/android.hardware.graphics.common-V6-ndk.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/lib64/android.hardware.graphics.common-V6-ndk.so \
     vendor/motorola/tank/proprietary/system_ext/lib64/libenginepostproc.moto.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/lib64/libenginepostproc.moto.so \
     vendor/motorola/tank/proprietary/system_ext/lib64/libmotopostprocclient.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/lib64/libmotopostprocclient.so \
-    vendor/motorola/tank/proprietary/system_ext/lib64/vendor.qti.hardware.camera.postproc@1.0.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/lib64/vendor.qti.hardware.camera.postproc@1.0.so \
     vendor/motorola/tank/proprietary/vendor/etc/jiigan/cache_rear_tele:$(TARGET_COPY_OUT_VENDOR)/etc/jiigan/cache_rear_tele \
     vendor/motorola/tank/proprietary/vendor/etc/jiigan/dgain_mask_rear_tele.bin:$(TARGET_COPY_OUT_VENDOR)/etc/jiigan/dgain_mask_rear_tele.bin \
     vendor/motorola/tank/proprietary/vendor/etc/jiigan/effect_param_rear_tele.json:$(TARGET_COPY_OUT_VENDOR)/etc/jiigan/effect_param_rear_tele.json \
