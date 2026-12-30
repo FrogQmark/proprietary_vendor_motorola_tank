@@ -9,6 +9,8 @@ PRODUCT_PACKAGES += \
     CarrierConfigOverlay
 
 PRODUCT_COPY_FILES += \
+    vendor/motorola/tank/proprietary/vendor/lib/liboemcrypto.so:$(TARGET_COPY_OUT_VENDOR)/lib/liboemcrypto.so \
+    vendor/motorola/tank/proprietary/vendor/lib64/liboemcrypto.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liboemcrypto.so \
     vendor/motorola/tank/proprietary/product/etc/CarrierSettings/carrier_list.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/carrier_list.pb \
     vendor/motorola/tank/proprietary/product/etc/CarrierSettings/others.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/others.pb \
     vendor/motorola/tank/proprietary/product/etc/CarrierSettings/s001001.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s001001.pb \
